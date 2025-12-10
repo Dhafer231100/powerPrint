@@ -1,0 +1,48 @@
+# Power Print Website - Robots.txt
+# Optimized for search engine crawling
+
+User-agent: *
+Allow: /
+
+# Allow important resources
+Allow: /fr/
+Allow: /en/
+Allow: /ar/
+Allow: /static/
+Allow: /assets/
+Allow: /images/
+
+# Disallow development and private areas
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /temp/
+Disallow: /*.map
+
+# Sitemap location
+Sitemap: https://powerprint.tn/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Special instructions for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Block bad bots
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
